@@ -56,22 +56,18 @@ Ranking by failure risk alone would be the wrong policy: the top 10% by failure 
 ## How it works
 
 ```mermaid
-flowchart LR
-  subgraph Offline
-    T[Job traces] --> D[(DuckDB<br/>jobs table)]
-    D --> Q[features.sql<br/>ASOF joins]
-    Q --> TR[Time-based backtest<br/>and training]
-    TR --> M[LightGBM models]
-    TR --> R[reports/, MLflow]
-  end
-  subgraph Online
-    S[Scheduler hook] --> A[FastAPI]
-    A --> L[(SQLite event log)]
-    L --> O[OnlineStore<br/>live counts]
-    O --> P[Prediction]
-  end
+flowchart TB
+  T[Job traces] --> D[(DuckDB jobs table)]
+  D --> Q[features.sql: ASOF joins]
+  Q --> TR[Time-based backtest and training]
+  TR --> R[reports/ and MLflow]
+  TR --> M[LightGBM models]
+  S[Scheduler hook] --> A[FastAPI]
+  A --> L[(SQLite event log)]
+  L --> O[OnlineStore: live counts]
+  Q <-. "same 38 features,<br/>zero mismatches" .-> O
+  O --> P[Prediction]
   M --> P
-  Q <-. "parity test: 38 features,<br/>zero mismatches" .-> O
 ```
 
 - **Point-in-time features** ([`features.sql`](src/triage/sql/features.sql)). A user's previous job is often still running when they submit the next one, so its outcome is not known yet. History is keyed on when a job *ended* and joined with a strict "before this submission".
@@ -118,7 +114,12 @@ curl -X POST localhost:8000/v1/jobs -H 'content-type: application/json' -d '{
 ```
 
 ```json
-{"job_id": "1", "p_failure": 0.115, "p_quick_failure": 0.027, "preflight_if_queued_10_min": false}
+{
+  "job_id": "1",
+  "p_failure": 0.115,
+  "p_quick_failure": 0.027,
+  "preflight_if_queued_10_min": false
+}
 ```
 
 Report that it crashed after a minute, then submit the same kind of job again:
@@ -133,7 +134,12 @@ curl -X POST localhost:8000/v1/jobs -H 'content-type: application/json' -d '{
 ```
 
 ```json
-{"job_id": "2", "p_failure": 0.648, "p_quick_failure": 0.633, "preflight_if_queued_10_min": true}
+{
+  "job_id": "2",
+  "p_failure": 0.648,
+  "p_quick_failure": 0.633,
+  "preflight_if_queued_10_min": true
+}
 ```
 
 Probabilities are rounded here. Measured locally over HTTP on 3,000 real jobs, a submission took 2.0 ms at the median and 4.2 ms at the 99th percentile.
