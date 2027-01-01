@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="256" viewBox="0 0 760 256" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>PR-AUC on the September 2020 holdout, by model</title>
+<rect width="760" height="256" fill="#191919"/>
+<text x="12" y="24" font-size="16" font-weight="600" fill="#efefef">How well each model finds the jobs that will fail</text>
+<text x="12" y="45" font-size="13" fill="#9c9c9c">PR-AUC on September 2020, 214,312 submissions. Higher is better, 1 is perfect.</text>
+<text x="180" y="83" font-size="13" text-anchor="end" font-weight="600" fill="#efefef">LightGBM</text>
+<path d="M190 68h381.7a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-381.7z" fill="#338ced"/>
+<text x="583.7" y="83" font-size="13" font-weight="600" fill="#efefef">0.803</text>
+<text x="180" y="119" font-size="13" text-anchor="end" font-weight="400" fill="#efefef">Logistic regression</text>
+<path d="M190 104h373.4a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-373.4z" fill="#5c5c5c"/>
+<text x="575.4" y="119" font-size="13" font-weight="400" fill="#efefef">0.786</text>
+<text x="180" y="155" font-size="13" text-anchor="end" font-weight="400" fill="#efefef">User's last five jobs</text>
+<path d="M190 140h321.4a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-321.4z" fill="#5c5c5c"/>
+<text x="523.4" y="155" font-size="13" font-weight="400" fill="#efefef">0.678</text>
+<text x="180" y="191" font-size="13" text-anchor="end" font-weight="400" fill="#efefef">User's last job failed</text>
+<path d="M190 176h236.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-236.5z" fill="#5c5c5c"/>
+<text x="438.5" y="191" font-size="13" font-weight="400" fill="#efefef">0.501</text>
+<text x="180" y="227" font-size="13" text-anchor="end" font-weight="400" fill="#efefef">Always the average rate</text>
+<path d="M190 212h69.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-69.6z" fill="#5c5c5c"/>
+<text x="271.6" y="227" font-size="13" font-weight="400" fill="#efefef">0.153</text>
+</svg>
