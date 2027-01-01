@@ -1,0 +1,38 @@
+{
+  "honest model": {
+    "n": 199093,
+    "failure_rate": 0.17479770760398408,
+    "pr_auc": 0.7880783676990242,
+    "roc_auc": 0.9343246121499156,
+    "brier": 0.07238539774238276,
+    "ece": 0.004384359896727532,
+    "precision_at_budget": 0.8389170726806972,
+    "recall_at_budget": 0.4799287376799517,
+    "queue_hours_before_quick_failure": 3479.066388888889,
+    "share_of_those_hours_flagged": 0.05883634650068557
+  },
+  "careless model, as its author would report it": {
+    "n": 199093,
+    "failure_rate": 0.17479770760398408,
+    "pr_auc": 0.8136253822692526,
+    "roc_auc": 0.9445066697565906,
+    "brier": 0.06744189403606636,
+    "ece": 0.0031247013899898465,
+    "precision_at_budget": 0.8618212868551911,
+    "recall_at_budget": 0.49303180943076347,
+    "queue_hours_before_quick_failure": 3479.066388888889,
+    "share_of_those_hours_flagged": 0.1536812358424063
+  },
+  "careless model, with the history a live system really has": {
+    "n": 199093,
+    "failure_rate": 0.17479770760398408,
+    "pr_auc": 0.7820607915998682,
+    "roc_auc": 0.9328583455062034,
+    "brier": 0.07369032768031564,
+    "ece": 0.010025396660623504,
+    "precision_at_budget": 0.8296750213471294,
+    "recall_at_budget": 0.4746415332892733,
+    "queue_hours_before_quick_failure": 3479.066388888889,
+    "share_of_those_hours_flagged": 0.07371845208472676
+  }
+}

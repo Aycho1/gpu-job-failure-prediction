@@ -1,0 +1,75 @@
+{
+  "users_in_test": 7,
+  "constant": {
+    "n": 9954,
+    "failure_rate": 0.29485633916013665,
+    "pr_auc": 0.29485633916013665,
+    "roc_auc": 0.5,
+    "brier": 0.24981447983813004,
+    "ece": 0.21151245028003973,
+    "precision_at_budget": 0.3005025125628141,
+    "recall_at_budget": 0.10187393526405451,
+    "queue_hours_before_quick_failure": 78.28694444444444,
+    "share_of_those_hours_flagged": 0.0704388769235682
+  },
+  "last_outcome": {
+    "n": 9954,
+    "failure_rate": 0.29485633916013665,
+    "pr_auc": 0.668663261990452,
+    "roc_auc": 0.8464781040898238,
+    "brier": 0.13250954390194897,
+    "ece": 0.12105686156319068,
+    "precision_at_budget": 0.7809045226130653,
+    "recall_at_budget": 0.2647359454855196,
+    "queue_hours_before_quick_failure": 78.28694444444444,
+    "share_of_those_hours_flagged": 0.22176253313132244
+  },
+  "recent_rate": {
+    "n": 9954,
+    "failure_rate": 0.29485633916013665,
+    "pr_auc": 0.7591505794044584,
+    "roc_auc": 0.8807330698641531,
+    "brier": 0.11855682689669249,
+    "ece": 0.09554743780107988,
+    "precision_at_budget": 0.8603015075376884,
+    "recall_at_budget": 0.29165247018739354,
+    "queue_hours_before_quick_failure": 78.28694444444444,
+    "share_of_those_hours_flagged": 0.23425929539833873
+  },
+  "logistic": {
+    "n": 9954,
+    "failure_rate": 0.29485633916013665,
+    "pr_auc": 0.8100422651664942,
+    "roc_auc": 0.8780303789689364,
+    "brier": 0.136836702205202,
+    "ece": 0.1237023724334536,
+    "precision_at_budget": 0.9346733668341709,
+    "recall_at_budget": 0.31686541737649065,
+    "queue_hours_before_quick_failure": 78.28694444444444,
+    "share_of_those_hours_flagged": 0.110522898312121
+  },
+  "helios_model_unchanged": {
+    "n": 9954,
+    "failure_rate": 0.29485633916013665,
+    "pr_auc": 0.8081160106470274,
+    "roc_auc": 0.9014600914092268,
+    "brier": 0.11806145645799226,
+    "ece": 0.08093786656498793,
+    "precision_at_budget": 0.8994974874371859,
+    "recall_at_budget": 0.3049403747870528,
+    "queue_hours_before_quick_failure": 78.28694444444444,
+    "share_of_those_hours_flagged": 0.09481501456536318
+  },
+  "trained_on_kalos": {
+    "n": 9954,
+    "failure_rate": 0.29485633916013665,
+    "pr_auc": 0.8367375687471934,
+    "roc_auc": 0.8697819716889155,
+    "brier": 0.15704064644368557,
+    "ece": 0.17935485840232182,
+    "precision_at_budget": 0.9748743718592965,
+    "recall_at_budget": 0.33049403747870526,
+    "queue_hours_before_quick_failure": 78.28694444444444,
+    "share_of_those_hours_flagged": 0.10783336231030433
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "threshold_from_august": 0.1950523156614364,
+  "queued_bursts": 7172,
+  "users": 355,
+  "share_flagged": 0.1741494701617401,
+  "precision": 0.255404323458767,
+  "base_rate": 0.09383714445064138,
+  "avoidable_hours": 2979.1319444444443,
+  "share_hours_caught": 0.44712735579668766,
+  "share_hours_caught_95": [
+    0.35854337120289576,
+    0.5493431896077862
+  ],
+  "minus_logistic_at_20pct_95": [
+    -0.054371693500411225,
+    0.1269165495752527
+  ]
+}

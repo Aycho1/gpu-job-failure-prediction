@@ -1,0 +1,10 @@
+{
+  "days": 27,
+  "rule_of_thumb_alert_days": 27,
+  "drift_alert_days": 9,
+  "performance_alert_days": 0,
+  "both": 0,
+  "median_roc_auc": 0.9312801878051147,
+  "min_roc_auc": 0.8510353852764613,
+  "median_share_of_outcomes_known_after_24h": 0.984456533807039
+}

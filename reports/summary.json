@@ -1,0 +1,90 @@
+{
+  "chosen": "large",
+  "best_baseline": "logistic",
+  "train_rows": 1316263,
+  "holdout": {
+    "constant": {
+      "n": 214312,
+      "failure_rate": 0.15328586360073165,
+      "pr_auc": 0.15328586360073165,
+      "roc_auc": 0.5,
+      "brier": 0.12979338691008224,
+      "ece": 0.0765225845479241,
+      "precision_at_budget": 0.15398254864448696,
+      "recall_at_budget": 0.10045356305744117,
+      "queue_hours_before_quick_failure": 3126.95,
+      "share_of_those_hours_flagged": 0.06126950116460662
+    },
+    "last_outcome": {
+      "n": 214312,
+      "failure_rate": 0.15328586360073165,
+      "pr_auc": 0.5010161255746366,
+      "roc_auc": 0.8107927967797355,
+      "brier": 0.10219913024002389,
+      "ece": 0.09737205569450147,
+      "precision_at_budget": 0.6604451495497177,
+      "recall_at_budget": 0.4308544640954613,
+      "queue_hours_before_quick_failure": 3126.95,
+      "share_of_those_hours_flagged": 0.1410216913534843
+    },
+    "recent_rate": {
+      "n": 214312,
+      "failure_rate": 0.15328586360073165,
+      "pr_auc": 0.6778143327409444,
+      "roc_auc": 0.8913573882309866,
+      "brier": 0.07939358712102894,
+      "ece": 0.0668640676108843,
+      "precision_at_budget": 0.7879706966543791,
+      "recall_at_budget": 0.5140482785912148,
+      "queue_hours_before_quick_failure": 3126.95,
+      "share_of_those_hours_flagged": 0.09004816550028338
+    },
+    "logistic": {
+      "n": 214312,
+      "failure_rate": 0.15328586360073165,
+      "pr_auc": 0.786159339050391,
+      "roc_auc": 0.9415203920682009,
+      "brier": 0.06461433677321288,
+      "ece": 0.008475705233461946,
+      "precision_at_budget": 0.8097615603564929,
+      "recall_at_budget": 0.5282639797875255,
+      "queue_hours_before_quick_failure": 3126.95,
+      "share_of_those_hours_flagged": 0.10283165526933416
+    },
+    "lgbm": {
+      "n": 214312,
+      "failure_rate": 0.15328586360073165,
+      "pr_auc": 0.803447403424156,
+      "roc_auc": 0.9469006498742107,
+      "brier": 0.06135714889773238,
+      "ece": 0.004198358632456788,
+      "precision_at_budget": 0.8259997200317297,
+      "recall_at_budget": 0.5388572646190375,
+      "queue_hours_before_quick_failure": 3126.95,
+      "share_of_those_hours_flagged": 0.0724381763557318
+    }
+  },
+  "intervals": {
+    "pr_auc_vs_recent_rate": {
+      "diff": 0.1256330706832116,
+      "lo": 0.07823943879068086,
+      "hi": 0.1426171907047794
+    },
+    "pr_auc_vs_logistic": {
+      "diff": 0.017288064373764955,
+      "lo": 0.007535107379398981,
+      "hi": 0.04311545801346438
+    },
+    "recall_at_budget_vs_recent_rate": {
+      "diff": 0.024808986027822666,
+      "lo": 0.007738679227802586,
+      "hi": 0.05411121985670805
+    },
+    "recall_at_budget_vs_logistic": {
+      "diff": 0.010593284831512007,
+      "lo": 0.003687232706716936,
+      "hi": 0.019715633712215304
+    }
+  },
+  "september_top_decile_score": 0.5553907085705138
+}
